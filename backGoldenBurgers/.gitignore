@@ -1,0 +1,114 @@
+# ====================================================================
+# ARCHIVOS SENSIBLES - NO COMPARTIR
+# ====================================================================
+
+# Oracle Wallet (contiene credenciales de base de datos)
+wallet/
+**/wallet/
+*.sso
+*.p12
+cwallet.sso
+ewallet.p12
+
+# Credenciales de Firebase - MUY IMPORTANTE
+**/firebase-credentials.json
+**/serviceAccountKey.json
+firebase-credentials.json
+serviceAccountKey.json
+**/src/main/resources/firebase-credentials.json
+**/src/main/resources/serviceAccountKey.json
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.local
+
+# Application Properties con datos sensibles
+# NOTA: Los application.properties en src/main/resources SÍ se suben
+# porque usan ${VARIABLES_DE_ENTORNO}, pero aseguramos que
+# application-local.properties y similares NO se suban
+**/application-local.properties
+**/application-dev.properties
+!**/application.properties.example
+
+# ====================================================================
+# ARCHIVOS DE CONFIGURACION LOCAL
+# ====================================================================
+
+# Application properties con datos sensibles
+**/application-local.properties
+
+# ====================================================================
+# ARCHIVOS DE BUILD Y DEPENDENCIAS
+# ====================================================================
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ====================================================================
+# IDEs
+# ====================================================================
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Claude Code (historial y configuración)
+.claude/
+**/.claude/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# ====================================================================
+# SISTEMA OPERATIVO
+# ====================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# ====================================================================
+# LOGS
+# ====================================================================
+*.log
+logs/

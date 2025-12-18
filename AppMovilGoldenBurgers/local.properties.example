@@ -1,0 +1,27 @@
+# ====================================================================
+# CONFIGURACIÓN LOCAL - App Móvil Golden Burgers
+# ====================================================================
+# INSTRUCCIONES:
+# 1. Copia este archivo y renómbralo a "local.properties"
+# 2. Reemplaza las URLs con las de tu servidor
+# 3. NUNCA subas el archivo local.properties a Git (ya está en .gitignore)
+# ====================================================================
+
+# Ruta del Android SDK (auto-generada por Android Studio)
+sdk.dir=/Users/TU_USUARIO/Library/Android/sdk
+
+# ====================================================================
+# CONFIGURACIÓN DEL BACKEND
+# ====================================================================
+# URL del API Gateway
+# Desarrollo local: http://10.0.2.2:8080/api/ (emulador Android)
+# Desarrollo local: http://localhost:8080/api/ (dispositivo físico en misma red)
+# Producción: http://tu-servidor.com:8080/api/
+api.gateway.url=http://tu-servidor:8080/api/
+
+# ====================================================================
+# NOTAS
+# ====================================================================
+# - 10.0.2.2 es la IP especial del emulador Android para localhost
+# - Si usas dispositivo físico, usa la IP local de tu computadora
+# - Para producción, usa la URL pública del servidor

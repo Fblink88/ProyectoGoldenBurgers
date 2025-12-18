@@ -1,0 +1,124 @@
+# ====================================================================
+# GITIGNORE GLOBAL - Golden Burgers
+# ====================================================================
+# Este archivo protege credenciales y archivos sensibles en todo el proyecto
+# ====================================================================
+
+# ====================================================================
+# ARCHIVOS SENSIBLES - NUNCA SUBIR A GIT
+# ====================================================================
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.local
+
+# Credenciales de Firebase
+**/firebase-credentials.json
+**/serviceAccountKey.json
+**/google-services.json
+**/GoogleService-Info.plist
+
+# Oracle Wallet (contiene credenciales de BD)
+wallet/
+**/wallet/
+*.sso
+*.p12
+*.jks
+*.keystore
+
+# Propiedades locales de Android
+local.properties
+**/local.properties
+
+# ====================================================================
+# ARCHIVOS DE BUILD Y DEPENDENCIAS
+# ====================================================================
+
+# Node.js (Frontend React)
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+target/
+**/dist/
+**/build/
+**/target/
+
+# ====================================================================
+# IDEs Y EDITORES
+# ====================================================================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Android Studio
+.gradle/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Claude Code
+.claude/
+**/.claude/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# ====================================================================
+# SISTEMA OPERATIVO
+# ====================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# ====================================================================
+# LOGS
+# ====================================================================
+
+*.log
+logs/
+**/logs/
+
+# ====================================================================
+# ARCHIVOS TEMPORALES
+# ====================================================================
+
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.git.backup/
